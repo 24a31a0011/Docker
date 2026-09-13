@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>学生登録</title>
+</head>
+<body>
+
+<h1>学生登録</h1>
+
+<form action="register_student.php" method="post">
+
+    <div>
+        <label for="name">名前：</label>
+        <input type="text" id="name" name="name" required>
+    </div>
+
+    <br>
+
+    <div>
+        <label for="class_id">クラスID：</label>
+        <input type="number" id="class_id" name="class_id" required>
+    </div>
+
+    <br>
+
+    <button type="submit">登録</button>
+
+</form>
+
+<br>
+
+<a href="display_students.php">学生一覧を見る</a>
+
+</body>
+</html>
